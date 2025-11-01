@@ -1,0 +1,78 @@
+<Unit>:
+    BoxLayout:
+        orientation: 'vertical'
+        size: root.width, root.height
+        TextInput:
+            id: unit
+            text: '0'
+            font_size: 32
+            halign: 'right'
+            size_hint: (1, .25)
+        
+        GridLayout:
+            cols: 3
+            Button:
+                text: '7'
+                font_size: 32
+                on_press: root.numpress('7')
+            Button:
+                text: '8'
+                font_size: 32
+                on_press: root.numpress('8')
+            Button:
+                text: '9'
+                font_size: 32
+                on_press: root.numpress('9')
+            Button:
+                text: '4'
+                font_size: 32
+                on_press: root.numpress('4')
+            Button:
+                text: '5'
+                font_size: 32
+                on_press: root.numpress('5')
+            Button:
+                text: '6'
+                font_size: 32
+                on_press: root.numpress('6')
+            Button:
+                text: '1'
+                font_size: 32
+                on_press: root.numpress('1')
+            Button:
+                text: '2'
+                font_size: 32
+                on_press: root.numpress('2')
+            Button:
+                text: '3'
+                font_size: 32
+                on_press: root.numpress('3')
+            Button:
+                text: '.'
+                font_size: 32
+                on_press: root.numpress('.')
+            Button:
+                text: '0'
+                font_size: 32
+                on_press: root.numpress('0')
+
+            Button:
+                text: u'\u00AB'
+                font_size: 32
+                on_press: root.Backspace()
+
+
+            Button:
+                text: u'C \u00BB F'
+                font_size: 22
+                on_press: root.to_fahrenheit()
+
+            Button:
+                text: u'F \u00BB C'
+                font_size: 22
+                on_press: root.to_celsius()
+
+            Button:
+                text: 'C'
+                font_size: 25
+                on_press: root.Clear()
